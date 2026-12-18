@@ -1,0 +1,11 @@
+# Daily Practice
+
+A small public log of self-contained programming practice. Each entry is a worked example or exercise, with a runnable check where it fits. This is a practice log, not a record of coursework, employment, or project experience.
+
+## Index
+
+| Date | Entry | Check |
+| --- | --- | --- |
+| 2026-12-18 | Lower-bound binary search (`binary_search.py`) | `python -m unittest discover -s tests -v` |
+
+Run the checks from the repository root with Python 3. No third-party packages are needed.
