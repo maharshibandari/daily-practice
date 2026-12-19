@@ -7,5 +7,6 @@ A small public log of self-contained programming practice. Each entry is a worke
 | Date | Entry | Check |
 | --- | --- | --- |
 | 2026-12-18 | Lower-bound binary search (`binary_search.py`) | `python -m unittest discover -s tests -v` |
+| 2026-12-19 | First unique character index (`first_unique_index.py`) | `python -m unittest discover -s tests -v` |
 
 Run the checks from the repository root with Python 3. No third-party packages are needed.
