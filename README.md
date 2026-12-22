@@ -10,5 +10,6 @@ A small public log of self-contained programming practice. Each entry is a worke
 | 2026-12-19 | First unique character index (`first_unique_index.py`) | `python -m unittest discover -s tests -v` |
 | 2026-12-20 | Next greater value (`next_greater.py`) | `python -m unittest discover -s tests -v` |
 | 2026-12-21 | Balanced brackets (`balanced_brackets.py`) | `python -m unittest discover -s tests -v` |
+| 2026-12-22 | Two-sum index lookup (`two_sum.py`) | `python -m unittest discover -s tests -v` |
 
 Run the checks from the repository root with Python 3. No third-party packages are needed.
