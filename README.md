@@ -13,5 +13,6 @@ A small public log of self-contained programming practice. Each entry is a worke
 | 2026-12-22 | Two-sum index lookup (`two_sum.py`) | `python -m unittest discover -s tests -v` |
 | 2026-12-23 | Longest common prefix (`longest_common_prefix.py`) | `python -m unittest discover -s tests -v` |
 | 2026-12-24 | Merge two sorted lists (`merge_sorted.py`) | `python -m unittest discover -s tests -v` |
+| 2026-12-25 | Rotate a list right (`rotate_list.py`) | `python -m unittest discover -s tests -v` |
 
 Run the checks from the repository root with Python 3. No third-party packages are needed.
