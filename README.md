@@ -19,5 +19,6 @@ A small public log of self-contained programming practice. Each entry is a worke
 | 2026-12-28 | Count subarrays with a target sum (`subarray_sum_count.py`) | `python -m unittest discover -s tests -v` |
 | 2026-12-29 | Transpose a rectangular matrix (`transpose.py`) | `python -m unittest discover -s tests -v` |
 | 2026-12-30 | Palindrome check (`palindrome.py`) | `python -m unittest discover -s tests -v` |
+| 2026-12-31 | Greatest common divisor (`gcd.py`) | `python -m unittest discover -s tests -v` |
 
 Run the checks from the repository root with Python 3. No third-party packages are needed.
