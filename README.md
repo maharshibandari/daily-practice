@@ -20,5 +20,6 @@ A small public log of self-contained programming practice. Each entry is a worke
 | 2026-12-29 | Transpose a rectangular matrix (`transpose.py`) | `python -m unittest discover -s tests -v` |
 | 2026-12-30 | Palindrome check (`palindrome.py`) | `python -m unittest discover -s tests -v` |
 | 2026-12-31 | Greatest common divisor (`gcd.py`) | `python -m unittest discover -s tests -v` |
+| 2027-01-01 | Merge sorted lists (`merge_lists.py`) | `python -m unittest discover -s tests -v` |
 
 Run the checks from the repository root with Python 3. No third-party packages are needed.
